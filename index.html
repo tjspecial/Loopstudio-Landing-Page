@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link href="style.css" rel="stylesheet"> <!-- link to external stylesheet -->
+  <title>Frontend Mentor | Loopstudios landing page</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="mobile-menu">
+      <div class="mobile-menu-header">
+        <img src="images/logo.svg" alt="logo">
+        <img src="images/icon-close.svg" alt="close-icon" class="close-icon" id="close-icon">
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Events</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">Support</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <section class="desktop-menu">
+      <header>
+        <div class="header-up">
+          <img src="images/logo.svg" alt="logo">
+          <img src="images/icon-hamburger.svg" alt="hamburger-icon" class="hamburger-icon" id="hamburger-icon">
+          <nav class="header-list">
+            <ul>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Events</a></li>
+              <li><a href="#">Products</a></li>
+              <li><a href="#">Support</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="header-down">
+          <h1>Immersive experiences that deliver</h1>
+        </div>
+      </header>
+
+      <div class="interact">
+        <img src="images/mobile/image-interactive.jpg" alt="interactive-image" class="interact-mobile">
+        <img src="images/desktop/image-interactive.jpg" alt="interactive-image" class="interact-desktop">
+        <div class="interact-text">
+          <h2>The leader in interactive VR</h2>
+          <p>Founded in 2011, Loopstudios has been producing world-class virtual reality 
+          projects for some of the best companies around the globe. Our award-winning 
+          creations have transformed businesses through digital experiences that bind 
+          to their brand.</p>
+        </div>
+      </div>
+
+      <div class="creations">
+        <div class="creation-header">
+          <h2>Our creations</h2>
+          <button class="button-desktop">See All</button>
+        </div>
+
+        <div class="creation-grid">
+          <div class="creation-item">
+            <img src="images/mobile/image-deep-earth.jpg" alt="deep-earth-image" class="creation-mobile">
+            <img src="images/desktop/image-deep-earth.jpg" alt="deep-earth-image" class="creation-desktop" hidden>
+            <h3 class="creation-text">Deep Earth</h3>
+          </div>
+          <div class="creation-item">
+            <img src="images/mobile/image-night-arcade.jpg" alt="night-arcade-image" class="creation-mobile">
+            <img src="images/desktop/image-night-arcade.jpg" alt="night-arcade-image" class="creation-desktop" hidden>
+            <h3 class="creation-text">Night Arcade</h3>
+          </div>
+          <div class="creation-item">
+            <img src="images/mobile/image-soccer-team.jpg" alt="soccer-team-image" class="creation-mobile">
+            <img src="images/desktop/image-soccer-team.jpg" alt="soccer-team-image" class="creation-desktop" hidden>
+            <h3 class="creation-text">Soccer Team VR</h3>
+          </div>
+          <div class="creation-item">
+            <img src="images/mobile/image-grid.jpg" alt="the-grid-image" class="creation-mobile">
+            <img src="images/desktop/image-grid.jpg" alt="the-grid-image" class="creation-desktop" hidden>
+            <h3 class="creation-text">The Grid</h3>
+          </div>
+          <div class="creation-item">
+            <img src="images/mobile/image-from-above.jpg" alt="from-above-image" class="creation-mobile">
+            <img src="images/desktop/image-from-above.jpg" alt="from-above-image" class="creation-desktop" hidden>
+            <h3 class="creation-text">From Up Above VR</h3>
+          </div>
+          <div class="creation-item">
+            <img src="images/mobile/image-pocket-borealis.jpg" alt="pocket-borealis-image" class="creation-mobile">
+            <img src="images/desktop/image-pocket-borealis.jpg" alt="pocket-borealis-image" class="creation-desktop" hidden>
+            <h3 class="creation-text">Pocket Borealis</h3>
+          </div>
+          <div class="creation-item">
+            <img src="images/mobile/image-curiosity.jpg" alt="curiosity-image" class="creation-mobile">
+            <img src="images/desktop/image-curiosity.jpg" alt="curiosity-image" class="creation-desktop" hidden>
+            <h3 class="creation-text">The Curiosity</h3>
+          </div>
+          <div class="creation-item" >
+            <img src="images/mobile/image-fisheye.jpg" alt="fisheye-image" class="creation-mobile">
+            <img src="images/desktop/image-fisheye.jpg" alt="fisheye-image" class="creation-desktop" hidden>
+            <h3 class="creation-text">Make It Fisheye</h3>
+          </div>
+        <div class="button-container">  
+          <button class="button-mobile">See all</button>
+        </div>
+      </div>
+
+      <div class="footer-content">
+        <div class="footer-details">
+          <img src="images/logo.svg" alt="logo">
+            <ul>
+              <li>About</li>
+              <li>Careers</li>
+              <li>Events</li>
+              <li>Products</li>
+              <li>Support</li>
+            </ul>
+        </div>
+        <div class="footer-socials">
+          <div class="socials">
+            <ul>
+              <li><img src="images/icon-facebook.svg"></li>
+              <li><img src="images/icon-twitter.svg"></li>
+              <li><img src="images/icon-pinterest.svg"></li>
+              <li><img src="images/icon-instagram.svg"></li>
+            </ul>
+          </div> 
+          <footer>
+            © 2021 Loopstudios. All rights reserved.
+          </footer>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script> <!-- link to external JavaScript file -->
+</body>
+</html>
